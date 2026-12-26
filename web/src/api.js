@@ -1,4 +1,5 @@
-const BASE = ''; // vite proxy handles /api
+const BASE =
+    import.meta.env.VITE_API_URL || ''; // vite proxy handles /api
 
 export function getToken() {
     return localStorage.getItem('kb_token');
